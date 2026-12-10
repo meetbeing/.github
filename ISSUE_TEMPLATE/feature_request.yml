@@ -1,0 +1,48 @@
+name: Feature request
+description: Propose a capability, a change in behaviour, or a documentation gap.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You can write in Chinese or English — both are fine.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What are you trying to do that the current version makes hard? Describe the situation, not the solution.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you propose
+      description: The shape of a solution you have in mind, if you have one.
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What you tried or considered
+      description: Workarounds, other projects that solve it, reasons you ruled something out.
+
+  - type: dropdown
+    id: scope
+    attributes:
+      label: How large is this
+      options:
+        - Small — a fix or a flag
+        - Medium — a new capability within the current design
+        - Large — changes the design or the protocol
+        - Documentation only
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and discussions for this.
+          required: true

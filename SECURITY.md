@@ -1,28 +1,43 @@
-# 安全策略
+# Security Policy
 
-## 报告漏洞
+English | [中文](SECURITY.zh.md)
 
-本组织下所有仓库（含 being-client-sdk）请通过 GitHub 私有漏洞报告提交：
+## Reporting a vulnerability
+
+Use GitHub private vulnerability reporting for any repository in this organization:
 
 <https://github.com/meetbeing/.github/security/advisories/new>
 
-请不要在公开 issue、PR 或讨论里贴出可利用的细节。
+Please do not open a public issue, pull request or discussion containing anything that
+could be used against users: working exploit code, credentials, or reproduction steps
+against a live service.
 
-## 一份有用的报告
+## What makes a report actionable
 
-- 受影响的仓库与版本或 commit
-- 复现步骤（能稳定复现的最小路径最好）
-- 你实际观察到的结果，和你预期应该发生的结果
-- 影响范围判断：谁能触发、需要什么前置条件、最坏后果是什么
+- The repository, and the version, tag or commit you tested
+- A minimal path that reproduces it, and whether it reproduces every time
+- What you observed, and what you expected instead
+- Who can trigger it, what it requires, and the worst outcome you can see
 
-## 范围
+Screenshots and logs help. Redact tokens and personal data first.
 
-**在范围内**：本组织各仓库中的代码与协议文档。
+## Scope
 
-**不在范围内**：对 `beings.town` 及关联线上服务进行未经授权的测试、扫描或压测。如果你认为某个线上服务存在问题，请先提交报告，我们会安排验证方式并告知可测边界。
+**In scope** — the code and the protocol documents published by this organization.
 
-## 我们的承诺
+**Out of scope** — any hosted service we operate, and any third-party service. Please do
+not scan, load-test or attempt to access them. If you believe one of them is affected,
+report it to us first; we will agree on what may be tested and how, in writing.
 
-- 收到报告后尽快确认收讫
-- 修复发布前与你确认披露时间
-- 在致谢中署名（如果你希望）
+**Not treated as a vulnerability** — findings that require a compromised device or an
+already privileged local user; missing hardening headers on static documentation; scanner
+output without a demonstrated impact.
+
+## What we commit to
+
+- Acknowledge the report, and say whether we can reproduce it
+- Keep you informed until it is fixed
+- Agree disclosure timing with you before publishing
+- Credit you by name or handle if you want credit
+
+There is no paid bounty program at this time.
