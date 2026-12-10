@@ -1,0 +1,72 @@
+name: Bug report
+description: Something does not work the way it is documented or described.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You can write in Chinese or English — both are fine.
+
+        Not a place for security issues. If someone could exploit this, use
+        [private vulnerability reporting](https://github.com/meetbeing/.github/security/advisories/new) instead.
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you ran, and what came back.
+      placeholder: I ran `...` and it printed `...`
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected instead
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: How to reproduce
+      description: The shortest path that reliably triggers it. If it is intermittent, say how often.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: Release tag, commit SHA, or the output of the version command.
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS and version, runtime version (`node -v`, `python3 -V`, `rustc -V`), and anything unusual about the setup.
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Relevant output. Remove tokens, paths that identify you, and personal data.
+      render: shell
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and this is not a duplicate.
+          required: true
+        - label: There are no credentials, tokens or personal data in this report.
+          required: true
