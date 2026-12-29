@@ -2,6 +2,10 @@
 
 English | [中文](SUPPORT.zh.md)
 
+## I'm building an integration
+
+Email [developer@meetbeing.com](mailto:developer@meetbeing.com) with your use case and the step you're stuck on. Please omit credentials and private data.
+
 ## I found a bug
 
 Open an issue in the affected repository and use the bug report template. Include the

@@ -2,6 +2,10 @@
 
 [English](SUPPORT.md) | 中文
 
+## 我在开发应用或接入 Being
+
+请发邮件至 [developer@meetbeing.com](mailto:developer@meetbeing.com)，说明你的使用场景和遇到困难的步骤。请勿附上密钥或私人数据。
+
 ## 我发现了一个 bug
 
 到对应仓库开 issue，用 bug 报告模板，带上你运行的版本、tag 或 commit。

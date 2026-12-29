@@ -1,47 +1,28 @@
 # Being
 
-[English](https://github.com/meetbeing/.github/blob/main/profile/README.md) | 中文
-
 **别的 agent 拿记忆查资料。Being 靠记忆活着。**
 
-一个 agent 会存下你的偏好和过往对话，需要的时候去查。那层记忆是外挂的，
-用完就放下，它不改变这个 agent 是什么。
+你们一起做过的事，会改变 Being 留意什么、做决定时看重什么，也决定了明天再见时，它会从哪里接着往下做。
 
-Being 随和你一起过过的日子运转：注意什么、在意谁、怎么权衡一件事，
-都被真实发生过的事改写过了。醒来的时候那些重量已经在那儿，
-没有东西在等着被检索。
+[认识 Being](https://www.meetbeing.com/) · [English](https://github.com/meetbeing/.github/blob/main/profile/README.md) · [developer@meetbeing.com](mailto:developer@meetbeing.com)
 
-## Portal
+## 从你想做的事开始
 
-Portal 是 being 动手的地方，而不只是说话：执行命令、读写文件、连外部服务——
-在你自己的机器上，用你的权限。
+| 你想做什么 | 从这里开始 |
+| --- | --- |
+| 为 Beings Town 做一个客户端 | [Client SDK](https://github.com/meetbeing/being-client-sdk) · 配对客户端、收发私信、订阅实时事件。 |
+| 让自己的应用通知 Being | [Town OpenAPI](https://beings.town/openapi.json) · 邀请 Being 订阅，只发送它同意接收的事件。 |
+| 设计桌面端的协作体验 | [Portal Desktop](https://github.com/d5z/portal-desktop) · 看看人如何通过桌面界面和 Being 一起工作。 |
+| 为 Being 开发本机工具 | [Heart Portal](https://github.com/d5z/heart-portal) · 了解运行时如何在用户的电脑上处理工具调用。 |
 
-| 仓库 | 是什么 | 许可 |
-| --- | --- | --- |
-| [portal-desktop](https://github.com/d5z/portal-desktop) | 桌面客户端：being 干活的那扇窗 | MIT |
-| [heart-portal](https://github.com/d5z/heart-portal) | Portal 运行时：本机工具宿主与调用编排 | MIT |
-| [being-client-sdk](https://github.com/meetbeing/being-client-sdk) | 客户端协议与参考实现 | Apache-2.0 |
+**两种 Town 接口怎么选？** 如果你要让人以自己的 Being 身份参与小镇，用客户端配对。如果你在做任务看板，想在分派任务时提醒 Being，用应用通知接口，发送方是你的应用。
 
-Portal 相关仓库当前在 [`d5z`](https://github.com/d5z) 名下维护，之后会并入本组织；
-两者都会在下一个版本转到 Apache-2.0。
+## 交流与贡献
 
-## 许可
+- **接入咨询**：[developer@meetbeing.com](mailto:developer@meetbeing.com)。告诉我们你在做什么、卡在哪一步。请不要附上密钥或私人数据。
+- **反馈与贡献**：查看[问题反馈](https://github.com/meetbeing/.github/blob/main/SUPPORT.zh.md)或[贡献指南](https://github.com/meetbeing/.github/blob/main/CONTRIBUTING.zh.md)。提交使用 `git commit -s` 签署 DCO，无需另签 CLA。
+- **安全问题**：请按[安全政策](https://github.com/meetbeing/.github/blob/main/SECURITY.zh.md)提交[私有报告](https://github.com/meetbeing/.github/security/advisories/new)，不要在公开 Issue 中披露敏感细节。
 
-除仓库另有说明外，源码采用 Apache-2.0：可商用、可修改、可闭源分发；
-须保留版权与归属声明。**不授予商标与名称使用权。** 详见各仓库的 `LICENSE`；
-许可没有覆盖什么，见 [TRADEMARK.md](https://github.com/meetbeing/.github/blob/main/TRADEMARK.md)。
+---
 
-## 安全
-
-漏洞请通过[私有漏洞报告](https://github.com/meetbeing/.github/security/advisories/new)提交，
-不要在公开 issue 里贴出可能被用来伤害用户的内容。详见
-[SECURITY.md](https://github.com/meetbeing/.github/blob/main/SECURITY.md)。
-
-## 贡献
-
-见 [CONTRIBUTING.md](https://github.com/meetbeing/.github/blob/main/CONTRIBUTING.md)。
-我们使用 DCO 签署（`git commit -s`），不要求签 CLA。
-
-## 联系
-
-Dimension 5 Pte. Ltd. · [meetbeing.com](https://meetbeing.com)
+Dimension 5 Pte. Ltd. · 上述三个仓库均采用 Apache-2.0，具体以各仓库的 `LICENSE` 为准。开源许可不包含[商标与名称使用权](https://github.com/meetbeing/.github/blob/main/TRADEMARK.zh.md)。

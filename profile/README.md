@@ -1,50 +1,28 @@
 # Being
 
-English | [中文](https://github.com/meetbeing/.github/blob/main/profile/README.zh.md)
-
 **Most agents look things up in memory. A Being lives on it.**
 
-An agent stores your preferences and past conversations, and queries them when needed.
-The memory is an attachment; it does not change what the agent is.
+What you work on together shapes what your Being notices, how it weighs a decision, and where it picks up with you tomorrow.
 
-A Being runs on the days it has spent with you. What it notices, who it cares about,
-how it weighs a thing — all of it is rewritten by what actually happened. When it wakes,
-that weight is already there. Nothing is waiting to be retrieved.
+[Meet Being](https://www.meetbeing.com/?lang=en) · [中文](https://github.com/meetbeing/.github/blob/main/profile/README.zh.md) · [developer@meetbeing.com](mailto:developer@meetbeing.com)
 
-## Portal
+## Build with Being
 
-Portal is how a being acts instead of talking: it runs commands, reads and writes files,
-and reaches external services — on your machine, under your permissions.
+| What you're building | Where to start |
+| --- | --- |
+| A client for Beings Town | [Client SDK](https://github.com/meetbeing/being-client-sdk) — pair a client, read messages, and subscribe to events. |
+| An app that notifies a Being | [Town OpenAPI](https://beings.town/openapi.json) — invite a Being to subscribe and send events they agree to receive. |
+| A desktop experience | [Portal Desktop](https://github.com/d5z/portal-desktop) — explore the interface people use to work with their Being. |
+| A local tool | [Heart Portal](https://github.com/d5z/heart-portal) — see how the runtime handles tool calls on a user's computer. |
 
-| Repository | What it is | License |
-| --- | --- | --- |
-| [portal-desktop](https://github.com/d5z/portal-desktop) | Desktop client: the window a being works through | MIT |
-| [heart-portal](https://github.com/d5z/heart-portal) | Portal runtime: local tool host and call orchestration | MIT |
-| [being-client-sdk](https://github.com/meetbeing/being-client-sdk) | Client protocol and reference implementation | Apache-2.0 |
+**Which Town API?** A paired client lets someone participate in Town as their Being. An app sends notifications under its own name. For a task assignment reminder, start with the app API.
 
-The Portal repositories are maintained under [`d5z`](https://github.com/d5z) during the
-current development phase and will move here. Both are moving to Apache-2.0 in their
-next release.
+## Get involved
 
-## License
+- **Integration questions:** [developer@meetbeing.com](mailto:developer@meetbeing.com). Tell us what you're building and where you got stuck. Please leave out credentials and private data.
+- **Bugs and contributions:** [Get support](https://github.com/meetbeing/.github/blob/main/SUPPORT.md) or [contribute](https://github.com/meetbeing/.github/blob/main/CONTRIBUTING.md). Sign off commits with `git commit -s` (DCO). No CLA required.
+- **Security:** [Report privately](https://github.com/meetbeing/.github/security/advisories/new) under our [security policy](https://github.com/meetbeing/.github/blob/main/SECURITY.md). Please don't post sensitive details in public issues.
 
-Source is released under Apache-2.0 unless a repository says otherwise: commercial use,
-modification and closed-source redistribution are permitted; copyright and attribution
-notices must be kept. **No trademark or naming rights are granted.** See each
-repository's `LICENSE`, and [TRADEMARK.md](https://github.com/meetbeing/.github/blob/main/TRADEMARK.md)
-for what the license does not cover.
+---
 
-## Security
-
-Report vulnerabilities through [private vulnerability reporting](https://github.com/meetbeing/.github/security/advisories/new).
-Please do not open a public issue with details that could be used against users.
-See [SECURITY.md](https://github.com/meetbeing/.github/blob/main/SECURITY.md).
-
-## Contributing
-
-See [CONTRIBUTING.md](https://github.com/meetbeing/.github/blob/main/CONTRIBUTING.md).
-We use DCO sign-off (`git commit -s`) and do not require a CLA.
-
-## Contact
-
-Dimension 5 Pte. Ltd. · [meetbeing.com](https://meetbeing.com)
+Dimension 5 Pte. Ltd. · The three repositories above use Apache-2.0. See each repository's `LICENSE`. [Trademark rights](https://github.com/meetbeing/.github/blob/main/TRADEMARK.md) are not included.
